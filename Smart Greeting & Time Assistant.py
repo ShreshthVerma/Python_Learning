@@ -9,7 +9,7 @@ elif(current_hour>=16 and current_hour<20):
     print("Good Evening Mr.",a)
 elif(current_hour>=20 and current_hour<24):
     print("Good Night Mr.",a)
-elif(current_hour>0 and current_hour<5):
+elif(current_hour>=0 and current_hour<5):
     print("Soja Bhadwe",a)
 else:
     print("Invalid Hour")
